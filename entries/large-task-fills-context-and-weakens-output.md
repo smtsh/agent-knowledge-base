@@ -22,7 +22,7 @@ The goal of splitting is to keep each context small. It is not a claim that the 
 
 Any coding agent with a finite context window. The lesson applies when the work can be split into serial pieces, each with a bounded scope, that depend only on earlier pieces.
 
-How to split, track, and resume the work lives in the `task-divide-and-conquer` skill in [agent-kit](https://github.com/mengtaoxin/agent-kit/tree/main/skills/task-divide-and-conquer). Read that skill for the procedure. This entry records when to use it, and why that shape of split matches the failure.
+How to split, track, and resume the work lives in the `task-divide-and-conquer` skill in [agent-kit](https://github.com/smtsh/agent-kit/tree/main/skills/task-divide-and-conquer). Read that skill for the procedure. This entry records when to use it, and why that shape of split matches the failure.
 
 ## Why
 
@@ -71,4 +71,4 @@ Do not copy the skill's modes, file template, or prompts into the project. Follo
 
 ## References
 
-- Skill `task-divide-and-conquer`: [agent-kit/skills/task-divide-and-conquer](https://github.com/mengtaoxin/agent-kit/tree/main/skills/task-divide-and-conquer)
+- Skill `task-divide-and-conquer`: [agent-kit/skills/task-divide-and-conquer](https://github.com/smtsh/agent-kit/tree/main/skills/task-divide-and-conquer)
